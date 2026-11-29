@@ -3,7 +3,7 @@ services:
     name: flagrag
     runtime: node
     plan: free
-    buildCommand: npm install
+    buildCommand: npm install --ignore-scripts && mkdir -p node_modules/onnxruntime-node/bin/napi-v3/linux/x64 && cp vendor/onnxruntime-linux-x64/* node_modules/onnxruntime-node/bin/napi-v3/linux/x64/
     startCommand: node server.js
     healthCheckPath: /
     envVars:
