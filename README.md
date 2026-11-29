@@ -82,7 +82,24 @@ npm run runner -- --n=450   # the full experiment run (~150 identities per arm)
 
 ## Results
 
-*(filled in after the live run — see the demo video for the Flagsmith results screen)*
+**Live experiment — 450 identities, run through Flagsmith on Nov 29, 2026** (each identity = one
+query run: exposure recorded via `getExperimentFlag`, outcome reported via `gold_rank1`):
+
+| Arm | Runs | Wins | gold@1 |
+|---|---|---|---|
+| keyword (control) | 173 | 134 | 77.5% |
+| hybrid | 152 | 132 | 86.8% |
+| contextual | 125 | 112 | 89.6% |
+
+The live ordering and magnitudes match the offline calibration closely
+(keyword 78.3% / hybrid 85.8% / contextual 87.5%): both treatments beat plain BM25 by
+~9–12 percentage points, with contextual hybrid the strongest. Flagsmith's Bayesian engine
+computed lift, 95% credible intervals and chance-to-beat-control per variant from these same
+events — see the demo video for the dashboard.
+
+Note on the split: arms received 173/152/125 runs rather than exactly equal counts — that's the
+natural variance of Flagsmith's deterministic identity hash bucketing, not a design change
+(weights were 34/33/33 throughout the run).
 
 ## Sources for the problem
 

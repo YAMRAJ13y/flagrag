@@ -44,7 +44,10 @@ export async function getVariant(identifier) {
   if (liveMode) {
     // getExperimentFlag evaluates the experiment flag for the identity AND
     // records the exposure — a plain identity fetch would not enrol them.
-    return await fs.getExperimentFlag('retrieval_pipeline', identifier);
+    const flag = await fs.getExperimentFlag('retrieval_pipeline', identifier);
+    const variant = typeof flag === 'string' ? flag : flag?.value;
+    if (!variant) throw new Error(`no variant for ${identifier}: ${JSON.stringify(flag)}`);
+    return variant;
   }
   return offlineBucket(identifier);
 }
