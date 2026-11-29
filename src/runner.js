@@ -29,7 +29,10 @@ async function runOne(i) {
   if (!pipeline) throw new Error(`unknown variant: ${variant}`);
   const ranked = await pipeline(query.text, 5);
   const hit = ranked[0] && ranked[0].id === query.gold;
-  await trackConversion(identifier, hit);
+  // Occurrence metric semantics: the event must fire ONLY on success.
+  // Exposed identities that never send the event count as 0 — sending an
+  // event with value 0 would still count as a conversion.
+  if (hit) await trackConversion(identifier, hit);
   localCounts[variant] = localCounts[variant] || { runs: 0, hits: 0 };
   localCounts[variant].runs++;
   if (hit) localCounts[variant].hits++;
@@ -54,11 +57,10 @@ for (const [variant, c] of Object.entries(localCounts)) {
   console.log(`  ${variant.padEnd(11)} ${c.hits}/${c.runs} gold@1 (${((100 * c.hits) / c.runs).toFixed(1)}%)`);
 }
 
-if (!liveMode) {
-  mkdirSync('results', { recursive: true });
-  writeFileSync(`results/offline-${stamp}.json`, JSON.stringify({ n: rows.length, counts: localCounts, rows }, null, 1));
-  console.log(`\nsaved results/offline-${stamp}.json`);
-}
+mkdirSync('results', { recursive: true });
+const outName = `results/${liveMode ? 'live' : 'offline'}-${stamp}.json`;
+writeFileSync(outName, JSON.stringify({ n: rows.length, counts: localCounts, rows }, null, 1));
+console.log(`\nsaved ${outName}`);
 
 await stop();
 process.exit(0);

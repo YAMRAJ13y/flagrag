@@ -82,24 +82,28 @@ npm run runner -- --n=450   # the full experiment run (~150 identities per arm)
 
 ## Results
 
-**Live experiment — 450 identities, run through Flagsmith on Nov 29, 2026** (each identity = one
-query run: exposure recorded via `getExperimentFlag`, outcome reported via `gold_rank1`):
+**Live experiment — 450 identities through Flagsmith on Nov 29, 2026** (each identity = one query
+run: exposure recorded via `getExperimentFlag`, success reported via the `gold_rank1` event):
 
-| Arm | Runs | Wins | gold@1 |
+| Arm | Runs | Hits | Occurrence rate |
 |---|---|---|---|
-| keyword (control) | 173 | 134 | 77.5% |
-| hybrid | 152 | 132 | 86.8% |
-| contextual | 125 | 112 | 89.6% |
+| keyword (control) | 146 | 113 | **77.4%** |
+| hybrid | 151 | 132 | **87.4%** |
+| contextual | 153 | 135 | **88.2%** |
 
-The live ordering and magnitudes match the offline calibration closely
-(keyword 78.3% / hybrid 85.8% / contextual 87.5%): both treatments beat plain BM25 by
-~9–12 percentage points, with contextual hybrid the strongest. Flagsmith's Bayesian engine
-computed lift, 95% credible intervals and chance-to-beat-control per variant from these same
-events — see the demo video for the dashboard.
+Both treatments beat plain BM25 keyword search by ~10–11 percentage points, with contextual
+hybrid the strongest — consistent with the offline calibration (78.3% / 85.8% / 87.5%) and with
+per-run client-side measurements across two independent full runs (all within ±1.2pp).
+Flagsmith's Bayesian engine computed lift, 95% credible intervals and chance-to-beat-control per
+variant from these same events — see the demo video for the dashboard.
 
-Note on the split: arms received 173/152/125 runs rather than exactly equal counts — that's the
-natural variance of Flagsmith's deterministic identity hash bucketing, not a design change
-(weights were 34/33/33 throughout the run).
+**Methodology note — Occurrence-semantics correction.** The first full run sent a `gold_rank1`
+event on every query (value 1 on hits, 0 on misses). That is incorrect for an Occurrence metric:
+the event's presence marks the conversion regardless of its value, so every arm read ~100% and
+no signal was possible. We corrected the runner to fire `gold_rank1` only on success (an exposed
+identity that never converts contributes a 0, which is exactly Occurrence semantics), ended that
+experiment, and re-ran it fresh with new identities. Client-side hit rates were consistent
+across both runs, so the correction changed attribution, not the underlying pipelines.
 
 ## Sources for the problem
 

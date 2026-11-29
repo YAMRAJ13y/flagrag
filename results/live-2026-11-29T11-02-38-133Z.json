@@ -1,0 +1,3169 @@
+{
+ "n": 450,
+ "counts": {
+  "hybrid": {
+   "runs": 151,
+   "hits": 132
+  },
+  "keyword": {
+   "runs": 146,
+   "hits": 113
+  },
+  "contextual": {
+   "runs": 153,
+   "hits": 135
+  }
+ },
+ "rows": [
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-5",
+   "variant": "hybrid",
+   "qid": "q006",
+   "gold": "chunk_02",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-3",
+   "variant": "keyword",
+   "qid": "q004",
+   "gold": "chunk_02",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-7",
+   "variant": "hybrid",
+   "qid": "q008",
+   "gold": "chunk_03",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-4",
+   "variant": "hybrid",
+   "qid": "q005",
+   "gold": "chunk_02",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-1",
+   "variant": "keyword",
+   "qid": "q002",
+   "gold": "chunk_01",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-0",
+   "variant": "contextual",
+   "qid": "q001",
+   "gold": "chunk_01",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-6",
+   "variant": "contextual",
+   "qid": "q007",
+   "gold": "chunk_03",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-2",
+   "variant": "contextual",
+   "qid": "q003",
+   "gold": "chunk_01",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-8",
+   "variant": "hybrid",
+   "qid": "q009",
+   "gold": "chunk_03",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-9",
+   "variant": "hybrid",
+   "qid": "q010",
+   "gold": "chunk_04",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-10",
+   "variant": "hybrid",
+   "qid": "q011",
+   "gold": "chunk_04",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-11",
+   "variant": "keyword",
+   "qid": "q012",
+   "gold": "chunk_04",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-12",
+   "variant": "keyword",
+   "qid": "q013",
+   "gold": "chunk_05",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-14",
+   "variant": "keyword",
+   "qid": "q015",
+   "gold": "chunk_05",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-13",
+   "variant": "contextual",
+   "qid": "q014",
+   "gold": "chunk_05",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-15",
+   "variant": "keyword",
+   "qid": "q016",
+   "gold": "chunk_06",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-16",
+   "variant": "keyword",
+   "qid": "q017",
+   "gold": "chunk_06",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-17",
+   "variant": "keyword",
+   "qid": "q018",
+   "gold": "chunk_06",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-18",
+   "variant": "hybrid",
+   "qid": "q019",
+   "gold": "chunk_07",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-19",
+   "variant": "hybrid",
+   "qid": "q020",
+   "gold": "chunk_07",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-20",
+   "variant": "contextual",
+   "qid": "q021",
+   "gold": "chunk_07",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-22",
+   "variant": "hybrid",
+   "qid": "q023",
+   "gold": "chunk_08",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-21",
+   "variant": "hybrid",
+   "qid": "q022",
+   "gold": "chunk_08",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-23",
+   "variant": "keyword",
+   "qid": "q024",
+   "gold": "chunk_08",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-25",
+   "variant": "contextual",
+   "qid": "q026",
+   "gold": "chunk_09",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-24",
+   "variant": "contextual",
+   "qid": "q025",
+   "gold": "chunk_09",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-26",
+   "variant": "hybrid",
+   "qid": "q027",
+   "gold": "chunk_09",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-27",
+   "variant": "contextual",
+   "qid": "q028",
+   "gold": "chunk_10",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-28",
+   "variant": "hybrid",
+   "qid": "q029",
+   "gold": "chunk_10",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-29",
+   "variant": "hybrid",
+   "qid": "q030",
+   "gold": "chunk_10",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-31",
+   "variant": "hybrid",
+   "qid": "q032",
+   "gold": "chunk_11",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-30",
+   "variant": "keyword",
+   "qid": "q031",
+   "gold": "chunk_11",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-32",
+   "variant": "hybrid",
+   "qid": "q033",
+   "gold": "chunk_11",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-33",
+   "variant": "contextual",
+   "qid": "q034",
+   "gold": "chunk_12",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-34",
+   "variant": "hybrid",
+   "qid": "q035",
+   "gold": "chunk_12",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-36",
+   "variant": "hybrid",
+   "qid": "q037",
+   "gold": "chunk_13",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-35",
+   "variant": "hybrid",
+   "qid": "q036",
+   "gold": "chunk_12",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-37",
+   "variant": "contextual",
+   "qid": "q038",
+   "gold": "chunk_13",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-38",
+   "variant": "contextual",
+   "qid": "q039",
+   "gold": "chunk_13",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-39",
+   "variant": "keyword",
+   "qid": "q040",
+   "gold": "chunk_14",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-40",
+   "variant": "keyword",
+   "qid": "q041",
+   "gold": "chunk_14",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-42",
+   "variant": "contextual",
+   "qid": "q043",
+   "gold": "chunk_15",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-41",
+   "variant": "contextual",
+   "qid": "q042",
+   "gold": "chunk_14",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-43",
+   "variant": "hybrid",
+   "qid": "q044",
+   "gold": "chunk_15",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-44",
+   "variant": "hybrid",
+   "qid": "q045",
+   "gold": "chunk_15",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-46",
+   "variant": "contextual",
+   "qid": "q047",
+   "gold": "chunk_16",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-47",
+   "variant": "keyword",
+   "qid": "q048",
+   "gold": "chunk_16",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-48",
+   "variant": "contextual",
+   "qid": "q049",
+   "gold": "chunk_17",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-50",
+   "variant": "hybrid",
+   "qid": "q051",
+   "gold": "chunk_17",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-52",
+   "variant": "hybrid",
+   "qid": "q053",
+   "gold": "chunk_18",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-51",
+   "variant": "keyword",
+   "qid": "q052",
+   "gold": "chunk_18",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-53",
+   "variant": "hybrid",
+   "qid": "q054",
+   "gold": "chunk_18",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-54",
+   "variant": "hybrid",
+   "qid": "q055",
+   "gold": "chunk_19",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-49",
+   "variant": "hybrid",
+   "qid": "q050",
+   "gold": "chunk_17",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-55",
+   "variant": "hybrid",
+   "qid": "q056",
+   "gold": "chunk_19",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-56",
+   "variant": "hybrid",
+   "qid": "q057",
+   "gold": "chunk_19",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-57",
+   "variant": "keyword",
+   "qid": "q058",
+   "gold": "chunk_20",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-58",
+   "variant": "keyword",
+   "qid": "q059",
+   "gold": "chunk_20",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-59",
+   "variant": "keyword",
+   "qid": "q060",
+   "gold": "chunk_20",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-60",
+   "variant": "keyword",
+   "qid": "q061",
+   "gold": "chunk_21",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-62",
+   "variant": "keyword",
+   "qid": "q063",
+   "gold": "chunk_21",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-61",
+   "variant": "keyword",
+   "qid": "q062",
+   "gold": "chunk_21",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-63",
+   "variant": "keyword",
+   "qid": "q064",
+   "gold": "chunk_22",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-64",
+   "variant": "keyword",
+   "qid": "q065",
+   "gold": "chunk_22",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-65",
+   "variant": "contextual",
+   "qid": "q066",
+   "gold": "chunk_22",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-67",
+   "variant": "contextual",
+   "qid": "q068",
+   "gold": "chunk_23",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-66",
+   "variant": "keyword",
+   "qid": "q067",
+   "gold": "chunk_23",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-70",
+   "variant": "keyword",
+   "qid": "q071",
+   "gold": "chunk_24",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-68",
+   "variant": "hybrid",
+   "qid": "q069",
+   "gold": "chunk_23",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-69",
+   "variant": "hybrid",
+   "qid": "q070",
+   "gold": "chunk_24",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-45",
+   "variant": "keyword",
+   "qid": "q046",
+   "gold": "chunk_16",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-73",
+   "variant": "contextual",
+   "qid": "q074",
+   "gold": "chunk_25",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-76",
+   "variant": "keyword",
+   "qid": "q077",
+   "gold": "chunk_26",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-78",
+   "variant": "keyword",
+   "qid": "q079",
+   "gold": "chunk_27",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-72",
+   "variant": "keyword",
+   "qid": "q073",
+   "gold": "chunk_25",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-75",
+   "variant": "contextual",
+   "qid": "q076",
+   "gold": "chunk_26",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-71",
+   "variant": "contextual",
+   "qid": "q072",
+   "gold": "chunk_24",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-74",
+   "variant": "hybrid",
+   "qid": "q075",
+   "gold": "chunk_25",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-77",
+   "variant": "contextual",
+   "qid": "q078",
+   "gold": "chunk_26",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-79",
+   "variant": "hybrid",
+   "qid": "q080",
+   "gold": "chunk_27",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-80",
+   "variant": "keyword",
+   "qid": "q081",
+   "gold": "chunk_27",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-83",
+   "variant": "keyword",
+   "qid": "q084",
+   "gold": "chunk_28",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-82",
+   "variant": "contextual",
+   "qid": "q083",
+   "gold": "chunk_28",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-84",
+   "variant": "keyword",
+   "qid": "q085",
+   "gold": "chunk_29",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-85",
+   "variant": "contextual",
+   "qid": "q086",
+   "gold": "chunk_29",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-81",
+   "variant": "hybrid",
+   "qid": "q082",
+   "gold": "chunk_28",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-86",
+   "variant": "hybrid",
+   "qid": "q087",
+   "gold": "chunk_29",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-87",
+   "variant": "keyword",
+   "qid": "q088",
+   "gold": "chunk_30",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-88",
+   "variant": "contextual",
+   "qid": "q089",
+   "gold": "chunk_30",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-90",
+   "variant": "keyword",
+   "qid": "q091",
+   "gold": "chunk_31",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-91",
+   "variant": "keyword",
+   "qid": "q092",
+   "gold": "chunk_31",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-92",
+   "variant": "contextual",
+   "qid": "q093",
+   "gold": "chunk_31",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-93",
+   "variant": "hybrid",
+   "qid": "q094",
+   "gold": "chunk_32",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-89",
+   "variant": "hybrid",
+   "qid": "q090",
+   "gold": "chunk_30",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-94",
+   "variant": "contextual",
+   "qid": "q095",
+   "gold": "chunk_32",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-95",
+   "variant": "hybrid",
+   "qid": "q096",
+   "gold": "chunk_32",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-96",
+   "variant": "hybrid",
+   "qid": "q097",
+   "gold": "chunk_33",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-97",
+   "variant": "keyword",
+   "qid": "q098",
+   "gold": "chunk_33",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-98",
+   "variant": "hybrid",
+   "qid": "q099",
+   "gold": "chunk_33",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-100",
+   "variant": "contextual",
+   "qid": "q101",
+   "gold": "chunk_34",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-99",
+   "variant": "contextual",
+   "qid": "q100",
+   "gold": "chunk_34",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-101",
+   "variant": "contextual",
+   "qid": "q102",
+   "gold": "chunk_34",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-102",
+   "variant": "hybrid",
+   "qid": "q103",
+   "gold": "chunk_35",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-103",
+   "variant": "contextual",
+   "qid": "q104",
+   "gold": "chunk_35",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-104",
+   "variant": "keyword",
+   "qid": "q105",
+   "gold": "chunk_35",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-105",
+   "variant": "keyword",
+   "qid": "q106",
+   "gold": "chunk_36",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-106",
+   "variant": "keyword",
+   "qid": "q107",
+   "gold": "chunk_36",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-107",
+   "variant": "keyword",
+   "qid": "q108",
+   "gold": "chunk_36",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-109",
+   "variant": "keyword",
+   "qid": "q110",
+   "gold": "chunk_37",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-108",
+   "variant": "contextual",
+   "qid": "q109",
+   "gold": "chunk_37",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-110",
+   "variant": "keyword",
+   "qid": "q111",
+   "gold": "chunk_37",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-112",
+   "variant": "contextual",
+   "qid": "q113",
+   "gold": "chunk_38",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-113",
+   "variant": "contextual",
+   "qid": "q114",
+   "gold": "chunk_38",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-111",
+   "variant": "hybrid",
+   "qid": "q112",
+   "gold": "chunk_38",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-114",
+   "variant": "keyword",
+   "qid": "q115",
+   "gold": "chunk_39",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-115",
+   "variant": "hybrid",
+   "qid": "q116",
+   "gold": "chunk_39",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-117",
+   "variant": "contextual",
+   "qid": "q118",
+   "gold": "chunk_40",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-116",
+   "variant": "hybrid",
+   "qid": "q117",
+   "gold": "chunk_39",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-118",
+   "variant": "contextual",
+   "qid": "q119",
+   "gold": "chunk_40",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-119",
+   "variant": "contextual",
+   "qid": "q120",
+   "gold": "chunk_40",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-122",
+   "variant": "hybrid",
+   "qid": "q003",
+   "gold": "chunk_01",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-120",
+   "variant": "keyword",
+   "qid": "q001",
+   "gold": "chunk_01",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-121",
+   "variant": "contextual",
+   "qid": "q002",
+   "gold": "chunk_01",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-123",
+   "variant": "hybrid",
+   "qid": "q004",
+   "gold": "chunk_02",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-124",
+   "variant": "contextual",
+   "qid": "q005",
+   "gold": "chunk_02",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-125",
+   "variant": "keyword",
+   "qid": "q006",
+   "gold": "chunk_02",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-126",
+   "variant": "keyword",
+   "qid": "q007",
+   "gold": "chunk_03",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-127",
+   "variant": "hybrid",
+   "qid": "q008",
+   "gold": "chunk_03",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-129",
+   "variant": "keyword",
+   "qid": "q010",
+   "gold": "chunk_04",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-128",
+   "variant": "hybrid",
+   "qid": "q009",
+   "gold": "chunk_03",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-130",
+   "variant": "hybrid",
+   "qid": "q011",
+   "gold": "chunk_04",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-131",
+   "variant": "contextual",
+   "qid": "q012",
+   "gold": "chunk_04",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-134",
+   "variant": "keyword",
+   "qid": "q015",
+   "gold": "chunk_05",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-133",
+   "variant": "keyword",
+   "qid": "q014",
+   "gold": "chunk_05",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-132",
+   "variant": "contextual",
+   "qid": "q013",
+   "gold": "chunk_05",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-135",
+   "variant": "contextual",
+   "qid": "q016",
+   "gold": "chunk_06",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-136",
+   "variant": "hybrid",
+   "qid": "q017",
+   "gold": "chunk_06",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-137",
+   "variant": "hybrid",
+   "qid": "q018",
+   "gold": "chunk_06",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-138",
+   "variant": "contextual",
+   "qid": "q019",
+   "gold": "chunk_07",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-139",
+   "variant": "hybrid",
+   "qid": "q020",
+   "gold": "chunk_07",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-141",
+   "variant": "keyword",
+   "qid": "q022",
+   "gold": "chunk_08",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-140",
+   "variant": "contextual",
+   "qid": "q021",
+   "gold": "chunk_07",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-142",
+   "variant": "contextual",
+   "qid": "q023",
+   "gold": "chunk_08",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-143",
+   "variant": "keyword",
+   "qid": "q024",
+   "gold": "chunk_08",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-145",
+   "variant": "keyword",
+   "qid": "q026",
+   "gold": "chunk_09",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-144",
+   "variant": "hybrid",
+   "qid": "q025",
+   "gold": "chunk_09",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-146",
+   "variant": "keyword",
+   "qid": "q027",
+   "gold": "chunk_09",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-147",
+   "variant": "hybrid",
+   "qid": "q028",
+   "gold": "chunk_10",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-148",
+   "variant": "contextual",
+   "qid": "q029",
+   "gold": "chunk_10",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-150",
+   "variant": "hybrid",
+   "qid": "q031",
+   "gold": "chunk_11",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-149",
+   "variant": "contextual",
+   "qid": "q030",
+   "gold": "chunk_10",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-151",
+   "variant": "keyword",
+   "qid": "q032",
+   "gold": "chunk_11",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-152",
+   "variant": "keyword",
+   "qid": "q033",
+   "gold": "chunk_11",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-154",
+   "variant": "keyword",
+   "qid": "q035",
+   "gold": "chunk_12",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-153",
+   "variant": "keyword",
+   "qid": "q034",
+   "gold": "chunk_12",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-155",
+   "variant": "keyword",
+   "qid": "q036",
+   "gold": "chunk_12",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-156",
+   "variant": "contextual",
+   "qid": "q037",
+   "gold": "chunk_13",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-158",
+   "variant": "keyword",
+   "qid": "q039",
+   "gold": "chunk_13",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-157",
+   "variant": "hybrid",
+   "qid": "q038",
+   "gold": "chunk_13",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-161",
+   "variant": "hybrid",
+   "qid": "q042",
+   "gold": "chunk_14",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-160",
+   "variant": "contextual",
+   "qid": "q041",
+   "gold": "chunk_14",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-159",
+   "variant": "hybrid",
+   "qid": "q040",
+   "gold": "chunk_14",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-162",
+   "variant": "contextual",
+   "qid": "q043",
+   "gold": "chunk_15",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-163",
+   "variant": "keyword",
+   "qid": "q044",
+   "gold": "chunk_15",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-165",
+   "variant": "keyword",
+   "qid": "q046",
+   "gold": "chunk_16",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-164",
+   "variant": "hybrid",
+   "qid": "q045",
+   "gold": "chunk_15",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-166",
+   "variant": "keyword",
+   "qid": "q047",
+   "gold": "chunk_16",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-168",
+   "variant": "keyword",
+   "qid": "q049",
+   "gold": "chunk_17",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-169",
+   "variant": "contextual",
+   "qid": "q050",
+   "gold": "chunk_17",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-167",
+   "variant": "contextual",
+   "qid": "q048",
+   "gold": "chunk_16",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-170",
+   "variant": "hybrid",
+   "qid": "q051",
+   "gold": "chunk_17",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-173",
+   "variant": "contextual",
+   "qid": "q054",
+   "gold": "chunk_18",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-172",
+   "variant": "contextual",
+   "qid": "q053",
+   "gold": "chunk_18",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-174",
+   "variant": "keyword",
+   "qid": "q055",
+   "gold": "chunk_19",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-171",
+   "variant": "keyword",
+   "qid": "q052",
+   "gold": "chunk_18",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-175",
+   "variant": "contextual",
+   "qid": "q056",
+   "gold": "chunk_19",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-176",
+   "variant": "hybrid",
+   "qid": "q057",
+   "gold": "chunk_19",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-179",
+   "variant": "keyword",
+   "qid": "q060",
+   "gold": "chunk_20",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-178",
+   "variant": "keyword",
+   "qid": "q059",
+   "gold": "chunk_20",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-180",
+   "variant": "contextual",
+   "qid": "q061",
+   "gold": "chunk_21",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-181",
+   "variant": "keyword",
+   "qid": "q062",
+   "gold": "chunk_21",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-177",
+   "variant": "hybrid",
+   "qid": "q058",
+   "gold": "chunk_20",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-182",
+   "variant": "hybrid",
+   "qid": "q063",
+   "gold": "chunk_21",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-183",
+   "variant": "keyword",
+   "qid": "q064",
+   "gold": "chunk_22",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-184",
+   "variant": "keyword",
+   "qid": "q065",
+   "gold": "chunk_22",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-185",
+   "variant": "hybrid",
+   "qid": "q066",
+   "gold": "chunk_22",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-187",
+   "variant": "hybrid",
+   "qid": "q068",
+   "gold": "chunk_23",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-186",
+   "variant": "contextual",
+   "qid": "q067",
+   "gold": "chunk_23",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-188",
+   "variant": "contextual",
+   "qid": "q069",
+   "gold": "chunk_23",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-189",
+   "variant": "contextual",
+   "qid": "q070",
+   "gold": "chunk_24",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-190",
+   "variant": "hybrid",
+   "qid": "q071",
+   "gold": "chunk_24",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-191",
+   "variant": "hybrid",
+   "qid": "q072",
+   "gold": "chunk_24",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-192",
+   "variant": "contextual",
+   "qid": "q073",
+   "gold": "chunk_25",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-193",
+   "variant": "hybrid",
+   "qid": "q074",
+   "gold": "chunk_25",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-194",
+   "variant": "contextual",
+   "qid": "q075",
+   "gold": "chunk_25",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-195",
+   "variant": "hybrid",
+   "qid": "q076",
+   "gold": "chunk_26",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-198",
+   "variant": "keyword",
+   "qid": "q079",
+   "gold": "chunk_27",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-196",
+   "variant": "hybrid",
+   "qid": "q077",
+   "gold": "chunk_26",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-197",
+   "variant": "contextual",
+   "qid": "q078",
+   "gold": "chunk_26",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-199",
+   "variant": "contextual",
+   "qid": "q080",
+   "gold": "chunk_27",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-200",
+   "variant": "contextual",
+   "qid": "q081",
+   "gold": "chunk_27",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-201",
+   "variant": "hybrid",
+   "qid": "q082",
+   "gold": "chunk_28",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-202",
+   "variant": "contextual",
+   "qid": "q083",
+   "gold": "chunk_28",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-204",
+   "variant": "contextual",
+   "qid": "q085",
+   "gold": "chunk_29",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-203",
+   "variant": "contextual",
+   "qid": "q084",
+   "gold": "chunk_28",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-206",
+   "variant": "contextual",
+   "qid": "q087",
+   "gold": "chunk_29",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-205",
+   "variant": "contextual",
+   "qid": "q086",
+   "gold": "chunk_29",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-207",
+   "variant": "hybrid",
+   "qid": "q088",
+   "gold": "chunk_30",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-208",
+   "variant": "keyword",
+   "qid": "q089",
+   "gold": "chunk_30",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-209",
+   "variant": "hybrid",
+   "qid": "q090",
+   "gold": "chunk_30",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-210",
+   "variant": "keyword",
+   "qid": "q091",
+   "gold": "chunk_31",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-211",
+   "variant": "hybrid",
+   "qid": "q092",
+   "gold": "chunk_31",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-213",
+   "variant": "keyword",
+   "qid": "q094",
+   "gold": "chunk_32",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-212",
+   "variant": "keyword",
+   "qid": "q093",
+   "gold": "chunk_31",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-214",
+   "variant": "keyword",
+   "qid": "q095",
+   "gold": "chunk_32",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-215",
+   "variant": "hybrid",
+   "qid": "q096",
+   "gold": "chunk_32",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-216",
+   "variant": "contextual",
+   "qid": "q097",
+   "gold": "chunk_33",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-217",
+   "variant": "hybrid",
+   "qid": "q098",
+   "gold": "chunk_33",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-218",
+   "variant": "contextual",
+   "qid": "q099",
+   "gold": "chunk_33",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-219",
+   "variant": "contextual",
+   "qid": "q100",
+   "gold": "chunk_34",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-220",
+   "variant": "keyword",
+   "qid": "q101",
+   "gold": "chunk_34",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-222",
+   "variant": "keyword",
+   "qid": "q103",
+   "gold": "chunk_35",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-221",
+   "variant": "contextual",
+   "qid": "q102",
+   "gold": "chunk_34",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-224",
+   "variant": "hybrid",
+   "qid": "q105",
+   "gold": "chunk_35",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-223",
+   "variant": "contextual",
+   "qid": "q104",
+   "gold": "chunk_35",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-225",
+   "variant": "keyword",
+   "qid": "q106",
+   "gold": "chunk_36",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-226",
+   "variant": "keyword",
+   "qid": "q107",
+   "gold": "chunk_36",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-228",
+   "variant": "keyword",
+   "qid": "q109",
+   "gold": "chunk_37",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-227",
+   "variant": "hybrid",
+   "qid": "q108",
+   "gold": "chunk_36",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-229",
+   "variant": "keyword",
+   "qid": "q110",
+   "gold": "chunk_37",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-230",
+   "variant": "hybrid",
+   "qid": "q111",
+   "gold": "chunk_37",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-231",
+   "variant": "keyword",
+   "qid": "q112",
+   "gold": "chunk_38",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-232",
+   "variant": "keyword",
+   "qid": "q113",
+   "gold": "chunk_38",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-233",
+   "variant": "contextual",
+   "qid": "q114",
+   "gold": "chunk_38",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-234",
+   "variant": "contextual",
+   "qid": "q115",
+   "gold": "chunk_39",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-235",
+   "variant": "keyword",
+   "qid": "q116",
+   "gold": "chunk_39",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-238",
+   "variant": "keyword",
+   "qid": "q119",
+   "gold": "chunk_40",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-236",
+   "variant": "contextual",
+   "qid": "q117",
+   "gold": "chunk_39",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-237",
+   "variant": "hybrid",
+   "qid": "q118",
+   "gold": "chunk_40",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-239",
+   "variant": "hybrid",
+   "qid": "q120",
+   "gold": "chunk_40",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-240",
+   "variant": "contextual",
+   "qid": "q001",
+   "gold": "chunk_01",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-242",
+   "variant": "hybrid",
+   "qid": "q003",
+   "gold": "chunk_01",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-241",
+   "variant": "keyword",
+   "qid": "q002",
+   "gold": "chunk_01",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-243",
+   "variant": "keyword",
+   "qid": "q004",
+   "gold": "chunk_02",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-244",
+   "variant": "contextual",
+   "qid": "q005",
+   "gold": "chunk_02",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-245",
+   "variant": "hybrid",
+   "qid": "q006",
+   "gold": "chunk_02",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-247",
+   "variant": "keyword",
+   "qid": "q008",
+   "gold": "chunk_03",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-246",
+   "variant": "contextual",
+   "qid": "q007",
+   "gold": "chunk_03",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-248",
+   "variant": "hybrid",
+   "qid": "q009",
+   "gold": "chunk_03",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-249",
+   "variant": "contextual",
+   "qid": "q010",
+   "gold": "chunk_04",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-250",
+   "variant": "keyword",
+   "qid": "q011",
+   "gold": "chunk_04",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-251",
+   "variant": "keyword",
+   "qid": "q012",
+   "gold": "chunk_04",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-252",
+   "variant": "hybrid",
+   "qid": "q013",
+   "gold": "chunk_05",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-253",
+   "variant": "contextual",
+   "qid": "q014",
+   "gold": "chunk_05",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-254",
+   "variant": "contextual",
+   "qid": "q015",
+   "gold": "chunk_05",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-255",
+   "variant": "contextual",
+   "qid": "q016",
+   "gold": "chunk_06",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-257",
+   "variant": "contextual",
+   "qid": "q018",
+   "gold": "chunk_06",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-256",
+   "variant": "hybrid",
+   "qid": "q017",
+   "gold": "chunk_06",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-258",
+   "variant": "hybrid",
+   "qid": "q019",
+   "gold": "chunk_07",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-259",
+   "variant": "hybrid",
+   "qid": "q020",
+   "gold": "chunk_07",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-260",
+   "variant": "contextual",
+   "qid": "q021",
+   "gold": "chunk_07",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-261",
+   "variant": "keyword",
+   "qid": "q022",
+   "gold": "chunk_08",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-262",
+   "variant": "keyword",
+   "qid": "q023",
+   "gold": "chunk_08",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-264",
+   "variant": "keyword",
+   "qid": "q025",
+   "gold": "chunk_09",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-263",
+   "variant": "contextual",
+   "qid": "q024",
+   "gold": "chunk_08",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-265",
+   "variant": "contextual",
+   "qid": "q026",
+   "gold": "chunk_09",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-266",
+   "variant": "hybrid",
+   "qid": "q027",
+   "gold": "chunk_09",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-267",
+   "variant": "hybrid",
+   "qid": "q028",
+   "gold": "chunk_10",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-268",
+   "variant": "keyword",
+   "qid": "q029",
+   "gold": "chunk_10",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-269",
+   "variant": "hybrid",
+   "qid": "q030",
+   "gold": "chunk_10",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-270",
+   "variant": "contextual",
+   "qid": "q031",
+   "gold": "chunk_11",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-271",
+   "variant": "contextual",
+   "qid": "q032",
+   "gold": "chunk_11",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-272",
+   "variant": "contextual",
+   "qid": "q033",
+   "gold": "chunk_11",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-273",
+   "variant": "hybrid",
+   "qid": "q034",
+   "gold": "chunk_12",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-274",
+   "variant": "keyword",
+   "qid": "q035",
+   "gold": "chunk_12",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-275",
+   "variant": "keyword",
+   "qid": "q036",
+   "gold": "chunk_12",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-277",
+   "variant": "keyword",
+   "qid": "q038",
+   "gold": "chunk_13",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-276",
+   "variant": "contextual",
+   "qid": "q037",
+   "gold": "chunk_13",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-278",
+   "variant": "contextual",
+   "qid": "q039",
+   "gold": "chunk_13",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-280",
+   "variant": "contextual",
+   "qid": "q041",
+   "gold": "chunk_14",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-282",
+   "variant": "hybrid",
+   "qid": "q043",
+   "gold": "chunk_15",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-281",
+   "variant": "hybrid",
+   "qid": "q042",
+   "gold": "chunk_14",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-283",
+   "variant": "contextual",
+   "qid": "q044",
+   "gold": "chunk_15",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-279",
+   "variant": "hybrid",
+   "qid": "q040",
+   "gold": "chunk_14",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-284",
+   "variant": "hybrid",
+   "qid": "q045",
+   "gold": "chunk_15",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-285",
+   "variant": "contextual",
+   "qid": "q046",
+   "gold": "chunk_16",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-286",
+   "variant": "keyword",
+   "qid": "q047",
+   "gold": "chunk_16",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-288",
+   "variant": "keyword",
+   "qid": "q049",
+   "gold": "chunk_17",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-287",
+   "variant": "keyword",
+   "qid": "q048",
+   "gold": "chunk_16",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-289",
+   "variant": "hybrid",
+   "qid": "q050",
+   "gold": "chunk_17",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-291",
+   "variant": "keyword",
+   "qid": "q052",
+   "gold": "chunk_18",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-290",
+   "variant": "keyword",
+   "qid": "q051",
+   "gold": "chunk_17",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-292",
+   "variant": "contextual",
+   "qid": "q053",
+   "gold": "chunk_18",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-293",
+   "variant": "contextual",
+   "qid": "q054",
+   "gold": "chunk_18",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-295",
+   "variant": "hybrid",
+   "qid": "q056",
+   "gold": "chunk_19",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-298",
+   "variant": "keyword",
+   "qid": "q059",
+   "gold": "chunk_20",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-297",
+   "variant": "contextual",
+   "qid": "q058",
+   "gold": "chunk_20",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-296",
+   "variant": "keyword",
+   "qid": "q057",
+   "gold": "chunk_19",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-299",
+   "variant": "contextual",
+   "qid": "q060",
+   "gold": "chunk_20",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-300",
+   "variant": "hybrid",
+   "qid": "q061",
+   "gold": "chunk_21",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-301",
+   "variant": "contextual",
+   "qid": "q062",
+   "gold": "chunk_21",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-302",
+   "variant": "contextual",
+   "qid": "q063",
+   "gold": "chunk_21",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-303",
+   "variant": "hybrid",
+   "qid": "q064",
+   "gold": "chunk_22",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-304",
+   "variant": "hybrid",
+   "qid": "q065",
+   "gold": "chunk_22",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-305",
+   "variant": "hybrid",
+   "qid": "q066",
+   "gold": "chunk_22",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-306",
+   "variant": "hybrid",
+   "qid": "q067",
+   "gold": "chunk_23",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-307",
+   "variant": "keyword",
+   "qid": "q068",
+   "gold": "chunk_23",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-309",
+   "variant": "keyword",
+   "qid": "q070",
+   "gold": "chunk_24",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-308",
+   "variant": "hybrid",
+   "qid": "q069",
+   "gold": "chunk_23",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-310",
+   "variant": "keyword",
+   "qid": "q071",
+   "gold": "chunk_24",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-311",
+   "variant": "keyword",
+   "qid": "q072",
+   "gold": "chunk_24",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-313",
+   "variant": "keyword",
+   "qid": "q074",
+   "gold": "chunk_25",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-312",
+   "variant": "hybrid",
+   "qid": "q073",
+   "gold": "chunk_25",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-314",
+   "variant": "contextual",
+   "qid": "q075",
+   "gold": "chunk_25",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-317",
+   "variant": "keyword",
+   "qid": "q078",
+   "gold": "chunk_26",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-315",
+   "variant": "contextual",
+   "qid": "q076",
+   "gold": "chunk_26",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-316",
+   "variant": "contextual",
+   "qid": "q077",
+   "gold": "chunk_26",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-318",
+   "variant": "contextual",
+   "qid": "q079",
+   "gold": "chunk_27",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-294",
+   "variant": "hybrid",
+   "qid": "q055",
+   "gold": "chunk_19",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-321",
+   "variant": "keyword",
+   "qid": "q082",
+   "gold": "chunk_28",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-320",
+   "variant": "hybrid",
+   "qid": "q081",
+   "gold": "chunk_27",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-322",
+   "variant": "hybrid",
+   "qid": "q083",
+   "gold": "chunk_28",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-323",
+   "variant": "contextual",
+   "qid": "q084",
+   "gold": "chunk_28",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-319",
+   "variant": "hybrid",
+   "qid": "q080",
+   "gold": "chunk_27",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-324",
+   "variant": "contextual",
+   "qid": "q085",
+   "gold": "chunk_29",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-325",
+   "variant": "hybrid",
+   "qid": "q086",
+   "gold": "chunk_29",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-326",
+   "variant": "contextual",
+   "qid": "q087",
+   "gold": "chunk_29",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-328",
+   "variant": "keyword",
+   "qid": "q089",
+   "gold": "chunk_30",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-330",
+   "variant": "contextual",
+   "qid": "q091",
+   "gold": "chunk_31",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-329",
+   "variant": "contextual",
+   "qid": "q090",
+   "gold": "chunk_30",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-331",
+   "variant": "hybrid",
+   "qid": "q092",
+   "gold": "chunk_31",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-332",
+   "variant": "hybrid",
+   "qid": "q093",
+   "gold": "chunk_31",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-327",
+   "variant": "keyword",
+   "qid": "q088",
+   "gold": "chunk_30",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-334",
+   "variant": "hybrid",
+   "qid": "q095",
+   "gold": "chunk_32",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-333",
+   "variant": "contextual",
+   "qid": "q094",
+   "gold": "chunk_32",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-335",
+   "variant": "keyword",
+   "qid": "q096",
+   "gold": "chunk_32",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-336",
+   "variant": "hybrid",
+   "qid": "q097",
+   "gold": "chunk_33",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-339",
+   "variant": "contextual",
+   "qid": "q100",
+   "gold": "chunk_34",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-338",
+   "variant": "keyword",
+   "qid": "q099",
+   "gold": "chunk_33",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-340",
+   "variant": "hybrid",
+   "qid": "q101",
+   "gold": "chunk_34",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-342",
+   "variant": "keyword",
+   "qid": "q103",
+   "gold": "chunk_35",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-341",
+   "variant": "hybrid",
+   "qid": "q102",
+   "gold": "chunk_34",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-343",
+   "variant": "contextual",
+   "qid": "q104",
+   "gold": "chunk_35",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-345",
+   "variant": "contextual",
+   "qid": "q106",
+   "gold": "chunk_36",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-346",
+   "variant": "hybrid",
+   "qid": "q107",
+   "gold": "chunk_36",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-347",
+   "variant": "hybrid",
+   "qid": "q108",
+   "gold": "chunk_36",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-348",
+   "variant": "hybrid",
+   "qid": "q109",
+   "gold": "chunk_37",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-349",
+   "variant": "keyword",
+   "qid": "q110",
+   "gold": "chunk_37",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-351",
+   "variant": "keyword",
+   "qid": "q112",
+   "gold": "chunk_38",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-352",
+   "variant": "keyword",
+   "qid": "q113",
+   "gold": "chunk_38",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-350",
+   "variant": "contextual",
+   "qid": "q111",
+   "gold": "chunk_37",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-353",
+   "variant": "contextual",
+   "qid": "q114",
+   "gold": "chunk_38",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-354",
+   "variant": "hybrid",
+   "qid": "q115",
+   "gold": "chunk_39",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-355",
+   "variant": "contextual",
+   "qid": "q116",
+   "gold": "chunk_39",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-356",
+   "variant": "contextual",
+   "qid": "q117",
+   "gold": "chunk_39",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-357",
+   "variant": "hybrid",
+   "qid": "q118",
+   "gold": "chunk_40",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-358",
+   "variant": "keyword",
+   "qid": "q119",
+   "gold": "chunk_40",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-337",
+   "variant": "contextual",
+   "qid": "q098",
+   "gold": "chunk_33",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-359",
+   "variant": "contextual",
+   "qid": "q120",
+   "gold": "chunk_40",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-360",
+   "variant": "hybrid",
+   "qid": "q001",
+   "gold": "chunk_01",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-362",
+   "variant": "hybrid",
+   "qid": "q003",
+   "gold": "chunk_01",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-363",
+   "variant": "contextual",
+   "qid": "q004",
+   "gold": "chunk_02",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-361",
+   "variant": "contextual",
+   "qid": "q002",
+   "gold": "chunk_01",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-365",
+   "variant": "contextual",
+   "qid": "q006",
+   "gold": "chunk_02",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-364",
+   "variant": "hybrid",
+   "qid": "q005",
+   "gold": "chunk_02",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-344",
+   "variant": "contextual",
+   "qid": "q105",
+   "gold": "chunk_35",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-366",
+   "variant": "keyword",
+   "qid": "q007",
+   "gold": "chunk_03",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-368",
+   "variant": "contextual",
+   "qid": "q009",
+   "gold": "chunk_03",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-367",
+   "variant": "keyword",
+   "qid": "q008",
+   "gold": "chunk_03",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-370",
+   "variant": "hybrid",
+   "qid": "q011",
+   "gold": "chunk_04",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-369",
+   "variant": "contextual",
+   "qid": "q010",
+   "gold": "chunk_04",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-371",
+   "variant": "contextual",
+   "qid": "q012",
+   "gold": "chunk_04",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-372",
+   "variant": "keyword",
+   "qid": "q013",
+   "gold": "chunk_05",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-374",
+   "variant": "keyword",
+   "qid": "q015",
+   "gold": "chunk_05",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-373",
+   "variant": "contextual",
+   "qid": "q014",
+   "gold": "chunk_05",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-375",
+   "variant": "hybrid",
+   "qid": "q016",
+   "gold": "chunk_06",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-376",
+   "variant": "contextual",
+   "qid": "q017",
+   "gold": "chunk_06",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-377",
+   "variant": "keyword",
+   "qid": "q018",
+   "gold": "chunk_06",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-378",
+   "variant": "hybrid",
+   "qid": "q019",
+   "gold": "chunk_07",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-381",
+   "variant": "keyword",
+   "qid": "q022",
+   "gold": "chunk_08",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-380",
+   "variant": "hybrid",
+   "qid": "q021",
+   "gold": "chunk_07",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-379",
+   "variant": "keyword",
+   "qid": "q020",
+   "gold": "chunk_07",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-382",
+   "variant": "keyword",
+   "qid": "q023",
+   "gold": "chunk_08",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-383",
+   "variant": "hybrid",
+   "qid": "q024",
+   "gold": "chunk_08",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-384",
+   "variant": "keyword",
+   "qid": "q025",
+   "gold": "chunk_09",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-386",
+   "variant": "hybrid",
+   "qid": "q027",
+   "gold": "chunk_09",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-389",
+   "variant": "keyword",
+   "qid": "q030",
+   "gold": "chunk_10",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-387",
+   "variant": "hybrid",
+   "qid": "q028",
+   "gold": "chunk_10",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-388",
+   "variant": "hybrid",
+   "qid": "q029",
+   "gold": "chunk_10",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-385",
+   "variant": "contextual",
+   "qid": "q026",
+   "gold": "chunk_09",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-391",
+   "variant": "contextual",
+   "qid": "q032",
+   "gold": "chunk_11",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-393",
+   "variant": "keyword",
+   "qid": "q034",
+   "gold": "chunk_12",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-392",
+   "variant": "hybrid",
+   "qid": "q033",
+   "gold": "chunk_11",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-395",
+   "variant": "keyword",
+   "qid": "q036",
+   "gold": "chunk_12",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-394",
+   "variant": "keyword",
+   "qid": "q035",
+   "gold": "chunk_12",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-396",
+   "variant": "contextual",
+   "qid": "q037",
+   "gold": "chunk_13",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-397",
+   "variant": "hybrid",
+   "qid": "q038",
+   "gold": "chunk_13",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-398",
+   "variant": "hybrid",
+   "qid": "q039",
+   "gold": "chunk_13",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-399",
+   "variant": "contextual",
+   "qid": "q040",
+   "gold": "chunk_14",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-400",
+   "variant": "contextual",
+   "qid": "q041",
+   "gold": "chunk_14",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-402",
+   "variant": "hybrid",
+   "qid": "q043",
+   "gold": "chunk_15",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-401",
+   "variant": "keyword",
+   "qid": "q042",
+   "gold": "chunk_14",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-404",
+   "variant": "contextual",
+   "qid": "q045",
+   "gold": "chunk_15",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-403",
+   "variant": "hybrid",
+   "qid": "q044",
+   "gold": "chunk_15",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-405",
+   "variant": "contextual",
+   "qid": "q046",
+   "gold": "chunk_16",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-406",
+   "variant": "contextual",
+   "qid": "q047",
+   "gold": "chunk_16",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-407",
+   "variant": "hybrid",
+   "qid": "q048",
+   "gold": "chunk_16",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-408",
+   "variant": "keyword",
+   "qid": "q049",
+   "gold": "chunk_17",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-409",
+   "variant": "contextual",
+   "qid": "q050",
+   "gold": "chunk_17",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-412",
+   "variant": "contextual",
+   "qid": "q053",
+   "gold": "chunk_18",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-410",
+   "variant": "hybrid",
+   "qid": "q051",
+   "gold": "chunk_17",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-411",
+   "variant": "hybrid",
+   "qid": "q052",
+   "gold": "chunk_18",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-413",
+   "variant": "keyword",
+   "qid": "q054",
+   "gold": "chunk_18",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-414",
+   "variant": "keyword",
+   "qid": "q055",
+   "gold": "chunk_19",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-415",
+   "variant": "hybrid",
+   "qid": "q056",
+   "gold": "chunk_19",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-390",
+   "variant": "hybrid",
+   "qid": "q031",
+   "gold": "chunk_11",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-416",
+   "variant": "hybrid",
+   "qid": "q057",
+   "gold": "chunk_19",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-418",
+   "variant": "keyword",
+   "qid": "q059",
+   "gold": "chunk_20",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-417",
+   "variant": "hybrid",
+   "qid": "q058",
+   "gold": "chunk_20",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-419",
+   "variant": "hybrid",
+   "qid": "q060",
+   "gold": "chunk_20",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-421",
+   "variant": "keyword",
+   "qid": "q062",
+   "gold": "chunk_21",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-422",
+   "variant": "keyword",
+   "qid": "q063",
+   "gold": "chunk_21",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-420",
+   "variant": "contextual",
+   "qid": "q061",
+   "gold": "chunk_21",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-424",
+   "variant": "hybrid",
+   "qid": "q065",
+   "gold": "chunk_22",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-423",
+   "variant": "contextual",
+   "qid": "q064",
+   "gold": "chunk_22",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-426",
+   "variant": "hybrid",
+   "qid": "q067",
+   "gold": "chunk_23",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-425",
+   "variant": "keyword",
+   "qid": "q066",
+   "gold": "chunk_22",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-428",
+   "variant": "keyword",
+   "qid": "q069",
+   "gold": "chunk_23",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-427",
+   "variant": "contextual",
+   "qid": "q068",
+   "gold": "chunk_23",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-429",
+   "variant": "keyword",
+   "qid": "q070",
+   "gold": "chunk_24",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-430",
+   "variant": "contextual",
+   "qid": "q071",
+   "gold": "chunk_24",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-431",
+   "variant": "hybrid",
+   "qid": "q072",
+   "gold": "chunk_24",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-432",
+   "variant": "contextual",
+   "qid": "q073",
+   "gold": "chunk_25",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-433",
+   "variant": "hybrid",
+   "qid": "q074",
+   "gold": "chunk_25",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-434",
+   "variant": "contextual",
+   "qid": "q075",
+   "gold": "chunk_25",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-435",
+   "variant": "contextual",
+   "qid": "q076",
+   "gold": "chunk_26",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-437",
+   "variant": "hybrid",
+   "qid": "q078",
+   "gold": "chunk_26",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-438",
+   "variant": "hybrid",
+   "qid": "q079",
+   "gold": "chunk_27",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-436",
+   "variant": "contextual",
+   "qid": "q077",
+   "gold": "chunk_26",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-441",
+   "variant": "keyword",
+   "qid": "q082",
+   "gold": "chunk_28",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-439",
+   "variant": "contextual",
+   "qid": "q080",
+   "gold": "chunk_27",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-440",
+   "variant": "hybrid",
+   "qid": "q081",
+   "gold": "chunk_27",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-442",
+   "variant": "keyword",
+   "qid": "q083",
+   "gold": "chunk_28",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-443",
+   "variant": "contextual",
+   "qid": "q084",
+   "gold": "chunk_28",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-444",
+   "variant": "contextual",
+   "qid": "q085",
+   "gold": "chunk_29",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-445",
+   "variant": "contextual",
+   "qid": "q086",
+   "gold": "chunk_29",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-446",
+   "variant": "contextual",
+   "qid": "q087",
+   "gold": "chunk_29",
+   "hit": false
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-447",
+   "variant": "keyword",
+   "qid": "q088",
+   "gold": "chunk_30",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-448",
+   "variant": "hybrid",
+   "qid": "q089",
+   "gold": "chunk_30",
+   "hit": true
+  },
+  {
+   "identifier": "run-2026-11-29T11-02-38-133Z-449",
+   "variant": "contextual",
+   "qid": "q090",
+   "gold": "chunk_30",
+   "hit": true
+  }
+ ]
+}
