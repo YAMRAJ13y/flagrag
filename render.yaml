@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: flagrag
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: FLAGSMITH_ENV_KEY
+        sync: false # set in the Render dashboard — server-side key, kept secret
