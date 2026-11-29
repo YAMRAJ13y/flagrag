@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FlagRAG — retrieval A/B/C test powered by Flagsmith</title>
+<style>
+  :root { --bg:#0d1117; --card:#161b22; --line:#21262d; --fg:#e6edf3; --dim:#8b949e; --acc:#3fb950; --acc2:#58a6ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--fg); }
+  .wrap { max-width:860px; margin:0 auto; padding:32px 20px 80px; }
+  h1 { font-size:26px; margin:0 0 4px; } h1 span { color:var(--acc2); }
+  .sub { color:var(--dim); margin:0 0 24px; }
+  .mode { display:inline-block; padding:2px 10px; border-radius:12px; font-size:12px; border:1px solid var(--line); margin-left:8px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:20px; margin-bottom:20px; }
+  h2 { font-size:16px; margin:0 0 12px; }
+  .row { display:flex; gap:10px; }
+  input[type=text] { flex:1; background:#0d1117; color:var(--fg); border:1px solid var(--line); border-radius:8px; padding:10px 14px; font-size:15px; }
+  button { background:var(--acc2); color:#0d1117; font-weight:600; border:0; border-radius:8px; padding:10px 18px; cursor:pointer; }
+  button.ghost { background:transparent; color:var(--acc2); border:1px solid var(--acc2); }
+  button:disabled { opacity:.5; cursor:wait; }
+  .badge { display:inline-block; background:#1f6feb33; color:var(--acc2); border:1px solid var(--acc2); padding:2px 10px; border-radius:12px; font-size:12px; margin:12px 0 0; }
+  .hit { background:var(--card); border:1px solid var(--line); border-left:3px solid var(--acc); border-radius:8px; padding:12px 14px; margin-top:10px; }
+  .hit .meta { color:var(--dim); font-size:12px; } .hit .meta b { color:var(--fg); font-weight:600; }
+  .hit p { margin:6px 0 0; font-size:13.5px; color:#c9d1d9; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th,td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--line); }
+  th { color:var(--dim); font-weight:500; }
+  .win { color:var(--acc); font-weight:700; }
+  .muted { color:var(--dim); font-size:12.5px; }
+  .spin { display:inline-block; width:14px; height:14px; border:2px solid var(--acc2); border-top-color:transparent; border-radius:50%; animation:1s linear infinite spin; vertical-align:-2px; }
+  @keyframes spin { to { transform:rotate(360deg); } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Flag<span>RAG</span> <span class="mode" id="mode">…</span></h1>
+  <p class="sub">One multivariate Flagsmith flag decides which retrieval architecture answers your question: <b>keyword</b> (BM25), <b>hybrid</b> (BM25 + embeddings, fused), or <b>contextual</b> (hybrid over context-prefixed chunks). Corpus: Flagsmith's own documentation.</p>
+
+  <div class="card">
+    <h2>Ask the docs</h2>
+    <div class="row">
+      <input id="q" type="text" placeholder="e.g. will the same user always see the same variant?" autofocus>
+      <button id="ask">Search</button>
+    </div>
+    <div id="out"></div>
+  </div>
+
+  <div class="card">
+    <h2>Ground-truth benchmark <span class="muted">(120 labeled questions, gold chunk must rank #1)</span></h2>
+    <button class="ghost" id="bench">Run benchmark</button>
+    <div id="bOut" style="margin-top:12px"></div>
+    <p class="muted" style="margin-top:10px">This is the offline calibration. The live Flagsmith experiment sends each query run as a real identity, records the exposure, and tracks <code>gold_rank1</code> — the same measurement, decided by real traffic.</p>
+  </div>
+
+  <div class="card">
+    <h2>Send live traffic</h2>
+    <div class="row">
+      <input id="n" type="number" value="30" min="1" max="200" style="width:90px">
+      <button class="ghost" id="sim">Send runs to Flagsmith</button>
+    </div>
+    <div id="sOut" class="muted" style="margin-top:10px"></div>
+  </div>
+</div>
+
+<script>
+  const identity = 'web-' + Math.random().toString(36).slice(2, 10);
+  const $ = id => document.getElementById(id);
+  fetch('/api/search', { method:'POST', headers:{'content-type':'application/json'}, body: JSON.stringify({ q:'ping', identity }) })
+    .then(r => r.json()).then(d => { $('mode').textContent = d.liveMode ? 'LIVE — traffic split by Flagsmith' : 'OFFLINE (no env key)'; })
+    .catch(() => { $('mode').textContent = 'OFFLINE (no env key)'; });
+
+  $('ask').onclick = ask; $('q').onkeydown = e => { if (e.key === 'Enter') ask(); };
+  function ask() {
+    const q = $('q').value.trim(); if (!q) return;
+    $('out').innerHTML = '<p class="muted"><span class="spin"></span> retrieving…</p>'; $('ask').disabled = true;
+    fetch('/api/search', { method:'POST', headers:{'content-type':'application/json'}, body: JSON.stringify({ q, identity }) })
+      .then(r => r.json()).then(d => {
+        $('ask').disabled = false;
+        if (d.error) { $('out').innerHTML = '<p class="muted">' + d.error + '</p>'; return; }
+        $('out').innerHTML = '<span class="badge">served by: ' + d.variant + '</span>' +
+          d.results.map(r => '<div class="hit"><div class="meta"><b>' + r.doc + '</b> — ' + r.section + '</div><p>' + r.text.slice(0, 240) + '…</p></div>').join('');
+      });
+  }
+
+  $('bench').onclick = () => {
+    $('bOut').innerHTML = '<p class="muted"><span class="spin"></span> running 3 pipelines × 120 questions…</p>';
+    fetch('/api/benchmark', { method:'POST' }).then(r => r.json()).then(d => {
+      const b = d.benchmark;
+      const rows = Object.entries(b).sort((a, z) => z[1].hits - a[1].hits);
+      $('bOut').innerHTML = '<table><tr><th>Pipeline</th><th>gold@1</th><th>Win rate</th><th>Time</th></tr>' +
+        rows.map(([n, v], i) => '<tr><td>' + n + (i === 0 ? ' <span class="win">← leader</span>' : '') + '</td><td>' + v.hits + '/' + v.total + '</td><td>' + (100 * v.hits / v.total).toFixed(1) + '%</td><td>' + v.ms + ' ms</td></tr>').join('') + '</table>';
+    });
+  };
+
+  $('sim').onclick = () => {
+    const n = parseInt($('n').value, 10) || 20;
+    $('sOut').innerHTML = '<span class="spin"></span> sending ' + n + ' identity runs through Flagsmith…';
+    fetch('/api/simulate', { method:'POST', headers:{'content-type':'application/json'}, body: JSON.stringify({ n }) })
+      .then(r => r.json()).then(d => { $('sOut').textContent = d.error ? d.error : ('sent ' + d.sent + ' runs — each one evaluated its own variant and tracked gold_rank1. Refresh results in the Flagsmith dashboard to watch win probability move.'); });
+  };
+</script>
+</body>
+</html>

@@ -1,0 +1,649 @@
+{
+ "n": 90,
+ "counts": {
+  "keyword": {
+   "runs": 32,
+   "hits": 27
+  },
+  "hybrid": {
+   "runs": 34,
+   "hits": 29
+  },
+  "contextual": {
+   "runs": 24,
+   "hits": 21
+  }
+ },
+ "rows": [
+  {
+   "identifier": "run-2",
+   "variant": "keyword",
+   "qid": "q003",
+   "gold": "chunk_01",
+   "hit": true
+  },
+  {
+   "identifier": "run-4",
+   "variant": "keyword",
+   "qid": "q005",
+   "gold": "chunk_02",
+   "hit": true
+  },
+  {
+   "identifier": "run-6",
+   "variant": "keyword",
+   "qid": "q007",
+   "gold": "chunk_03",
+   "hit": false
+  },
+  {
+   "identifier": "run-7",
+   "variant": "keyword",
+   "qid": "q008",
+   "gold": "chunk_03",
+   "hit": true
+  },
+  {
+   "identifier": "run-0",
+   "variant": "hybrid",
+   "qid": "q001",
+   "gold": "chunk_01",
+   "hit": true
+  },
+  {
+   "identifier": "run-12",
+   "variant": "keyword",
+   "qid": "q013",
+   "gold": "chunk_05",
+   "hit": false
+  },
+  {
+   "identifier": "run-1",
+   "variant": "hybrid",
+   "qid": "q002",
+   "gold": "chunk_01",
+   "hit": true
+  },
+  {
+   "identifier": "run-14",
+   "variant": "keyword",
+   "qid": "q015",
+   "gold": "chunk_05",
+   "hit": true
+  },
+  {
+   "identifier": "run-3",
+   "variant": "contextual",
+   "qid": "q004",
+   "gold": "chunk_02",
+   "hit": true
+  },
+  {
+   "identifier": "run-16",
+   "variant": "keyword",
+   "qid": "q017",
+   "gold": "chunk_06",
+   "hit": true
+  },
+  {
+   "identifier": "run-5",
+   "variant": "hybrid",
+   "qid": "q006",
+   "gold": "chunk_02",
+   "hit": true
+  },
+  {
+   "identifier": "run-8",
+   "variant": "contextual",
+   "qid": "q009",
+   "gold": "chunk_03",
+   "hit": false
+  },
+  {
+   "identifier": "run-9",
+   "variant": "hybrid",
+   "qid": "q010",
+   "gold": "chunk_04",
+   "hit": false
+  },
+  {
+   "identifier": "run-20",
+   "variant": "keyword",
+   "qid": "q021",
+   "gold": "chunk_07",
+   "hit": true
+  },
+  {
+   "identifier": "run-10",
+   "variant": "contextual",
+   "qid": "q011",
+   "gold": "chunk_04",
+   "hit": true
+  },
+  {
+   "identifier": "run-11",
+   "variant": "contextual",
+   "qid": "q012",
+   "gold": "chunk_04",
+   "hit": true
+  },
+  {
+   "identifier": "run-13",
+   "variant": "hybrid",
+   "qid": "q014",
+   "gold": "chunk_05",
+   "hit": true
+  },
+  {
+   "identifier": "run-15",
+   "variant": "hybrid",
+   "qid": "q016",
+   "gold": "chunk_06",
+   "hit": true
+  },
+  {
+   "identifier": "run-17",
+   "variant": "contextual",
+   "qid": "q018",
+   "gold": "chunk_06",
+   "hit": true
+  },
+  {
+   "identifier": "run-18",
+   "variant": "hybrid",
+   "qid": "q019",
+   "gold": "chunk_07",
+   "hit": true
+  },
+  {
+   "identifier": "run-19",
+   "variant": "hybrid",
+   "qid": "q020",
+   "gold": "chunk_07",
+   "hit": true
+  },
+  {
+   "identifier": "run-21",
+   "variant": "hybrid",
+   "qid": "q022",
+   "gold": "chunk_08",
+   "hit": true
+  },
+  {
+   "identifier": "run-22",
+   "variant": "hybrid",
+   "qid": "q023",
+   "gold": "chunk_08",
+   "hit": true
+  },
+  {
+   "identifier": "run-30",
+   "variant": "keyword",
+   "qid": "q031",
+   "gold": "chunk_11",
+   "hit": false
+  },
+  {
+   "identifier": "run-23",
+   "variant": "hybrid",
+   "qid": "q024",
+   "gold": "chunk_08",
+   "hit": false
+  },
+  {
+   "identifier": "run-24",
+   "variant": "contextual",
+   "qid": "q025",
+   "gold": "chunk_09",
+   "hit": false
+  },
+  {
+   "identifier": "run-25",
+   "variant": "contextual",
+   "qid": "q026",
+   "gold": "chunk_09",
+   "hit": true
+  },
+  {
+   "identifier": "run-26",
+   "variant": "contextual",
+   "qid": "q027",
+   "gold": "chunk_09",
+   "hit": true
+  },
+  {
+   "identifier": "run-27",
+   "variant": "hybrid",
+   "qid": "q028",
+   "gold": "chunk_10",
+   "hit": true
+  },
+  {
+   "identifier": "run-28",
+   "variant": "hybrid",
+   "qid": "q029",
+   "gold": "chunk_10",
+   "hit": true
+  },
+  {
+   "identifier": "run-37",
+   "variant": "keyword",
+   "qid": "q038",
+   "gold": "chunk_13",
+   "hit": true
+  },
+  {
+   "identifier": "run-29",
+   "variant": "hybrid",
+   "qid": "q030",
+   "gold": "chunk_10",
+   "hit": true
+  },
+  {
+   "identifier": "run-39",
+   "variant": "keyword",
+   "qid": "q040",
+   "gold": "chunk_14",
+   "hit": false
+  },
+  {
+   "identifier": "run-31",
+   "variant": "hybrid",
+   "qid": "q032",
+   "gold": "chunk_11",
+   "hit": false
+  },
+  {
+   "identifier": "run-41",
+   "variant": "keyword",
+   "qid": "q042",
+   "gold": "chunk_14",
+   "hit": true
+  },
+  {
+   "identifier": "run-32",
+   "variant": "contextual",
+   "qid": "q033",
+   "gold": "chunk_11",
+   "hit": true
+  },
+  {
+   "identifier": "run-43",
+   "variant": "keyword",
+   "qid": "q044",
+   "gold": "chunk_15",
+   "hit": true
+  },
+  {
+   "identifier": "run-44",
+   "variant": "keyword",
+   "qid": "q045",
+   "gold": "chunk_15",
+   "hit": true
+  },
+  {
+   "identifier": "run-33",
+   "variant": "contextual",
+   "qid": "q034",
+   "gold": "chunk_12",
+   "hit": true
+  },
+  {
+   "identifier": "run-46",
+   "variant": "keyword",
+   "qid": "q047",
+   "gold": "chunk_16",
+   "hit": true
+  },
+  {
+   "identifier": "run-34",
+   "variant": "contextual",
+   "qid": "q035",
+   "gold": "chunk_12",
+   "hit": true
+  },
+  {
+   "identifier": "run-35",
+   "variant": "hybrid",
+   "qid": "q036",
+   "gold": "chunk_12",
+   "hit": false
+  },
+  {
+   "identifier": "run-49",
+   "variant": "keyword",
+   "qid": "q050",
+   "gold": "chunk_17",
+   "hit": true
+  },
+  {
+   "identifier": "run-50",
+   "variant": "keyword",
+   "qid": "q051",
+   "gold": "chunk_17",
+   "hit": true
+  },
+  {
+   "identifier": "run-36",
+   "variant": "contextual",
+   "qid": "q037",
+   "gold": "chunk_13",
+   "hit": true
+  },
+  {
+   "identifier": "run-38",
+   "variant": "contextual",
+   "qid": "q039",
+   "gold": "chunk_13",
+   "hit": true
+  },
+  {
+   "identifier": "run-40",
+   "variant": "contextual",
+   "qid": "q041",
+   "gold": "chunk_14",
+   "hit": true
+  },
+  {
+   "identifier": "run-54",
+   "variant": "keyword",
+   "qid": "q055",
+   "gold": "chunk_19",
+   "hit": true
+  },
+  {
+   "identifier": "run-55",
+   "variant": "keyword",
+   "qid": "q056",
+   "gold": "chunk_19",
+   "hit": true
+  },
+  {
+   "identifier": "run-56",
+   "variant": "keyword",
+   "qid": "q057",
+   "gold": "chunk_19",
+   "hit": true
+  },
+  {
+   "identifier": "run-42",
+   "variant": "contextual",
+   "qid": "q043",
+   "gold": "chunk_15",
+   "hit": true
+  },
+  {
+   "identifier": "run-45",
+   "variant": "hybrid",
+   "qid": "q046",
+   "gold": "chunk_16",
+   "hit": true
+  },
+  {
+   "identifier": "run-59",
+   "variant": "keyword",
+   "qid": "q060",
+   "gold": "chunk_20",
+   "hit": true
+  },
+  {
+   "identifier": "run-47",
+   "variant": "contextual",
+   "qid": "q048",
+   "gold": "chunk_16",
+   "hit": true
+  },
+  {
+   "identifier": "run-61",
+   "variant": "keyword",
+   "qid": "q062",
+   "gold": "chunk_21",
+   "hit": true
+  },
+  {
+   "identifier": "run-48",
+   "variant": "hybrid",
+   "qid": "q049",
+   "gold": "chunk_17",
+   "hit": true
+  },
+  {
+   "identifier": "run-51",
+   "variant": "contextual",
+   "qid": "q052",
+   "gold": "chunk_18",
+   "hit": true
+  },
+  {
+   "identifier": "run-52",
+   "variant": "hybrid",
+   "qid": "q053",
+   "gold": "chunk_18",
+   "hit": true
+  },
+  {
+   "identifier": "run-53",
+   "variant": "hybrid",
+   "qid": "q054",
+   "gold": "chunk_18",
+   "hit": true
+  },
+  {
+   "identifier": "run-57",
+   "variant": "hybrid",
+   "qid": "q058",
+   "gold": "chunk_20",
+   "hit": true
+  },
+  {
+   "identifier": "run-58",
+   "variant": "hybrid",
+   "qid": "q059",
+   "gold": "chunk_20",
+   "hit": true
+  },
+  {
+   "identifier": "run-68",
+   "variant": "keyword",
+   "qid": "q069",
+   "gold": "chunk_23",
+   "hit": true
+  },
+  {
+   "identifier": "run-69",
+   "variant": "keyword",
+   "qid": "q070",
+   "gold": "chunk_24",
+   "hit": false
+  },
+  {
+   "identifier": "run-60",
+   "variant": "hybrid",
+   "qid": "q061",
+   "gold": "chunk_21",
+   "hit": true
+  },
+  {
+   "identifier": "run-62",
+   "variant": "contextual",
+   "qid": "q063",
+   "gold": "chunk_21",
+   "hit": true
+  },
+  {
+   "identifier": "run-72",
+   "variant": "keyword",
+   "qid": "q073",
+   "gold": "chunk_25",
+   "hit": true
+  },
+  {
+   "identifier": "run-73",
+   "variant": "keyword",
+   "qid": "q074",
+   "gold": "chunk_25",
+   "hit": true
+  },
+  {
+   "identifier": "run-63",
+   "variant": "contextual",
+   "qid": "q064",
+   "gold": "chunk_22",
+   "hit": true
+  },
+  {
+   "identifier": "run-64",
+   "variant": "hybrid",
+   "qid": "q065",
+   "gold": "chunk_22",
+   "hit": true
+  },
+  {
+   "identifier": "run-65",
+   "variant": "hybrid",
+   "qid": "q066",
+   "gold": "chunk_22",
+   "hit": true
+  },
+  {
+   "identifier": "run-66",
+   "variant": "hybrid",
+   "qid": "q067",
+   "gold": "chunk_23",
+   "hit": true
+  },
+  {
+   "identifier": "run-78",
+   "variant": "keyword",
+   "qid": "q079",
+   "gold": "chunk_27",
+   "hit": true
+  },
+  {
+   "identifier": "run-79",
+   "variant": "keyword",
+   "qid": "q080",
+   "gold": "chunk_27",
+   "hit": true
+  },
+  {
+   "identifier": "run-80",
+   "variant": "keyword",
+   "qid": "q081",
+   "gold": "chunk_27",
+   "hit": true
+  },
+  {
+   "identifier": "run-67",
+   "variant": "hybrid",
+   "qid": "q068",
+   "gold": "chunk_23",
+   "hit": true
+  },
+  {
+   "identifier": "run-70",
+   "variant": "hybrid",
+   "qid": "q071",
+   "gold": "chunk_24",
+   "hit": true
+  },
+  {
+   "identifier": "run-71",
+   "variant": "contextual",
+   "qid": "q072",
+   "gold": "chunk_24",
+   "hit": false
+  },
+  {
+   "identifier": "run-84",
+   "variant": "keyword",
+   "qid": "q085",
+   "gold": "chunk_29",
+   "hit": true
+  },
+  {
+   "identifier": "run-85",
+   "variant": "keyword",
+   "qid": "q086",
+   "gold": "chunk_29",
+   "hit": true
+  },
+  {
+   "identifier": "run-86",
+   "variant": "keyword",
+   "qid": "q087",
+   "gold": "chunk_29",
+   "hit": true
+  },
+  {
+   "identifier": "run-74",
+   "variant": "hybrid",
+   "qid": "q075",
+   "gold": "chunk_25",
+   "hit": true
+  },
+  {
+   "identifier": "run-75",
+   "variant": "hybrid",
+   "qid": "q076",
+   "gold": "chunk_26",
+   "hit": true
+  },
+  {
+   "identifier": "run-76",
+   "variant": "contextual",
+   "qid": "q077",
+   "gold": "chunk_26",
+   "hit": true
+  },
+  {
+   "identifier": "run-77",
+   "variant": "hybrid",
+   "qid": "q078",
+   "gold": "chunk_26",
+   "hit": false
+  },
+  {
+   "identifier": "run-81",
+   "variant": "contextual",
+   "qid": "q082",
+   "gold": "chunk_28",
+   "hit": true
+  },
+  {
+   "identifier": "run-82",
+   "variant": "hybrid",
+   "qid": "q083",
+   "gold": "chunk_28",
+   "hit": true
+  },
+  {
+   "identifier": "run-83",
+   "variant": "hybrid",
+   "qid": "q084",
+   "gold": "chunk_28",
+   "hit": true
+  },
+  {
+   "identifier": "run-87",
+   "variant": "hybrid",
+   "qid": "q088",
+   "gold": "chunk_30",
+   "hit": true
+  },
+  {
+   "identifier": "run-88",
+   "variant": "contextual",
+   "qid": "q089",
+   "gold": "chunk_30",
+   "hit": true
+  },
+  {
+   "identifier": "run-89",
+   "variant": "contextual",
+   "qid": "q090",
+   "gold": "chunk_30",
+   "hit": true
+  }
+ ]
+}

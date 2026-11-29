@@ -1,0 +1,17 @@
+{
+  "name": "flagrag",
+  "version": "1.0.0",
+  "description": "FlagRAG - A/B/C test of retrieval architectures (keyword vs hybrid vs contextual-hybrid) run through Flagsmith Experimentation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "runner": "node src/runner.js",
+    "dryrun": "node src/runner.js --offline",
+    "bench": "node src/bench.js"
+  },
+  "dependencies": {
+    "@flagsmith/nodejs": "^9.5.0",
+    "@huggingface/transformers": "^3.0.0"
+  }
+}

@@ -1,0 +1,242 @@
+[
+ {
+  "id": "chunk_01",
+  "doc": "Flagsmith Concepts",
+  "section": "What are feature flags",
+  "text": "A feature flag is a switch that lets you turn functionality on or off without deploying new code. Flagsmith supports two kinds of flags: boolean flags, which are simply on or off, and multivariate flags, which can hold several distinct values. Flags are scoped to a project and each environment keeps its own value for every flag, so a flag can be enabled in development while it is still disabled in production. Flags are commonly used for trunk-based development, canary releases, A/B testing and kill switches."
+ },
+ {
+  "id": "chunk_02",
+  "doc": "Managing Flags",
+  "section": "Creating a flag",
+  "text": "To create a flag in the Flagsmith dashboard, open your project and click Create Feature. Give the flag a name and an optional description, then choose its initial value for each environment. A new flag is disabled by default in every environment. You can change the enabled state and the value at any time from the feature list, and changes take effect immediately for all clients that poll or are served flags on request."
+ },
+ {
+  "id": "chunk_03",
+  "doc": "Managing Flags",
+  "section": "Multivariate flags and weights",
+  "text": "A multivariate flag holds one default value plus one or more variations. Each variation has a weight, and the weights must sum to 100 percent. The flag's current default value acts as the control. The dashboard offers a Split evenly button for equal distribution; for three arms, Split evenly assigns the control 34 percent and each of the two variations 33 percent. Changing the weights during a live test re-buckets identities, which can affect the statistical validity of a running experiment."
+ },
+ {
+  "id": "chunk_04",
+  "doc": "Managing Flags",
+  "section": "Identity overrides",
+  "text": "Any flag can be overridden for a specific identity. An identity override takes precedence over the environment default and over any multivariate weight allocation for that identity. Overrides are set in the dashboard on the identity page, or by sending traits and overrides through the identity endpoints. Identity overrides are intended for special cases such as internal staff, beta customers or individual troubleshooting, not for general rollouts."
+ },
+ {
+  "id": "chunk_05",
+  "doc": "Experimentation",
+  "section": "Creating an experiment",
+  "text": "An experiment is created from a multivariate flag. The flag's current value acts as the control and the multivariate variations are the treatments. Percentages must sum to 100 percent and you need at least two variants. A flag can only be in one active experiment at a time. When you create the experiment you attach a metric and set the expected direction for it. Starting the experiment opens its result window and begins recording exposures for identities that are served the flag."
+ },
+ {
+  "id": "chunk_06",
+  "doc": "Experimentation",
+  "section": "Metric types",
+  "text": "Metrics define what an experiment measures, and each metric aggregates events per identity. There are four metric types. Occurrence records whether an event was seen at least once for the identity, as a 0 or 1. Count records the number of times the event occurred. Sum totals the numeric value sent with each event across all of an identity's events. Mean averages the numeric value across an identity's events. The table in the results view shows totals for Count and Sum metrics and means for Occurrence and Mean metrics."
+ },
+ {
+  "id": "chunk_07",
+  "doc": "Experimentation",
+  "section": "Primary and guardrail metrics",
+  "text": "The experiment wizard attaches one primary metric, which is the metric the experiment is judged on. You also set the expected direction for the primary metric: increase, decrease, should not increase, or should not decrease. A guardrail metric is a metric you want to keep an eye on so that the change does not make something else worse, such as latency or error rate. Additional metrics can be attached through the API when the dashboard wizard only sends the first one."
+ },
+ {
+  "id": "chunk_08",
+  "doc": "Experimentation",
+  "section": "Sending events from JavaScript",
+  "text": "From the browser SDK you send an event with flagsmith.trackEvent. The first argument is the event name, and an optional object can carry a numeric value. For example flagsmith.trackEvent('purchase', { value: 99.5 }). Sum and Mean metrics aggregate the numeric value sent with each event, so your application must include it for those metric types. Events are buffered by the SDK and sent in batches, by default every 10 seconds."
+ },
+ {
+  "id": "chunk_09",
+  "doc": "Experimentation",
+  "section": "Enabling events on the SDK",
+  "text": "Event tracking must be enabled when you initialise the SDK by passing enableEvents: true to the init call. While events are enabled the SDK buffers them and ships them in batches. Before your application exits, call await flagsmith.flushEvents() so that any buffered events are delivered instead of being lost. Event names starting with a dollar sign are reserved and will throw an error. Events accept both the client-side key and the server-side key."
+ },
+ {
+  "id": "chunk_10",
+  "doc": "Experimentation",
+  "section": "Exposures and enrolment",
+  "text": "An exposure is the moment an identity is served a variation, and it is what enrols that identity in the experiment results. Users must be identified, because exposures and conversion events are joined per identity. Use the same identifier for the flag call and the events. Identities outside the experiment's rollout are not enrolled and record no exposure. An identity that has been exposed but sends no conversion event contributes a zero for Occurrence metrics and stays in the denominator."
+ },
+ {
+  "id": "chunk_11",
+  "doc": "Experimentation",
+  "section": "Conversion attribution",
+  "text": "Conversions are attributed post-exposure: an identity's events only count after its first exposure, and unmatched events are silently ignored. Exposures are deduplicated per identity, so each identity is counted once, in the variation it saw first. Events are delivered at least once, so a retried delivery can occasionally store an event twice, which can slightly inflate Count, Sum and Mean metrics. Occurrence metrics and exposures are not affected by duplicate deliveries."
+ },
+ {
+  "id": "chunk_12",
+  "doc": "Experimentation",
+  "section": "The experiment flag call",
+  "text": "The experiment flag call records the exposure as soon as it evaluates the flag. In the Node server SDK this is getExperimentFlag(featureId, identifier), which evaluates the experiment flag for an identity and records the exposure if the flag is enabled, the identity is enrolled in the rollout, and flags came from the server. A plain identity flags fetch does not record an experiment exposure, so use the experiment flag call when you need enrolment."
+ },
+ {
+  "id": "chunk_13",
+  "doc": "Experimentation",
+  "section": "The statistics engine",
+  "text": "For each metric the results scorecard reports how each variant did against control using a Bayesian engine. Three numbers are reported per variant: the lift versus control, a 95 percent credible interval around that lift, and the chance to beat control, which is the probability that the variant is genuinely better than control. Winning means over 95 percent chance to win, and losing means under 5 percent. When a variation reaches a 95 percent chance of beating control, a recommendation banner suggests rolling it out."
+ },
+ {
+  "id": "chunk_14",
+  "doc": "Experimentation",
+  "section": "Checking results safely",
+  "text": "It is safe to check an experiment's results whenever you like, because peeking does not inflate your error rate the way repeated p-value checks do in frequentist testing. Results are computed on demand: click Refresh results to recompute them, at most once every 5 minutes. The summary scorecards show users enrolled, the current winning variation, its chance to be best, and its lift versus control."
+ },
+ {
+  "id": "chunk_15",
+  "doc": "Experimentation",
+  "section": "Minimum sample sizes",
+  "text": "The results view shows a notice to collect data until every arm has at least 50 identities, and for conversion metrics at least 5 conversions, before conclusions are drawn. There is no fixed sample size requirement beyond this floor; how much data you need in practice depends on the effect size and how narrow you need the credible intervals to be before you act on the result."
+ },
+ {
+  "id": "chunk_16",
+  "doc": "Experimentation",
+  "section": "Sample ratio checks",
+  "text": "The engine runs a sample ratio check on the enrolled identities. It raises a warning when the observed split across variants is imbalanced by an amount that would be a one-in-a-thousand event or rarer. The check only runs once there are at least 100 identities enrolled, so small early imbalances do not trigger it. A triggered warning usually means something is wrong with how traffic is being split or how identities are being generated."
+ },
+ {
+  "id": "chunk_17",
+  "doc": "Experimentation",
+  "section": "Deterministic bucketing",
+  "text": "Bucketing is deterministic on the identity key, so the same identity always lands in the same variation within an environment. Bucketing only works when users are identified; anonymous traffic cannot be split across multivariate variations. Deterministic bucketing is per environment, and the same identity can land differently in a different environment. Changing variation weights during a live test re-buckets users and can affect the statistical validity of your results."
+ },
+ {
+  "id": "chunk_18",
+  "doc": "Managing Flags",
+  "section": "Percentage rollouts",
+  "text": "You can roll a flag out to a percentage of identities. Each identity and feature pair is merged and hashed to a floating point value between 0.0 and 1.0, and identities below the rollout threshold receive the flag. Because the value is derived from a stable hash of the identity key, the same identity always gets the same answer for the same rollout percentage, so users do not flip in and out of the rollout as they revisit."
+ },
+ {
+  "id": "chunk_19",
+  "doc": "Segments",
+  "section": "Targeting with segments",
+  "text": "A segment is a group of identities that match a set of rules based on their traits. For example, a segment can match every identity whose plan trait equals premium and whose country trait is in a list. Segments can be given their own flag values, overriding the environment default for everyone in the segment. Percentages can also be allocated within a segment so that only part of the segment receives a flag."
+ },
+ {
+  "id": "chunk_20",
+  "doc": "Identities",
+  "section": "Traits",
+  "text": "A trait is a piece of data stored against an identity, made of a trait_key and a trait_value. Traits can be strings, numbers or booleans. Traits are sent when identifying a user, or through the identity endpoints, and they persist for that identity in the environment. Segments are built from trait rules, so the traits you store determine which segments an identity belongs to. Traits are unique per identity, and sending a trait again updates its value."
+ },
+ {
+  "id": "chunk_21",
+  "doc": "JavaScript SDK",
+  "section": "Initialising the SDK",
+  "text": "Initialise the browser SDK with your environment key from the dashboard. Flagsmith.init({ environmentID: 'your-key' }) fetches the environment's flags. You can pass default flags to use before the network call resolves, enable analytics and events, and provide an identity to fetch identity-specific flags. The SDK caches flags locally and you can configure polling or use realtime updates to refresh them."
+ },
+ {
+  "id": "chunk_22",
+  "doc": "JavaScript SDK",
+  "section": "Identifying users",
+  "text": "The identify method takes a user identifier and optional traits: flagsmith.identify(userId, traits). This will create a user for your environment in the dashboard if they do not exist, and it also triggers a call to get flags for that identity, so identity flags are returned. You can call identify before or after you initialise the project; calling it after init re-fetches feature flags from the API. Identifying with the same identifier repeatedly returns the same identity's flags."
+ },
+ {
+  "id": "chunk_23",
+  "doc": "Server Side SDKs",
+  "section": "The Node.js SDK",
+  "text": "The Node SDK is installed as @flagsmith/nodejs and requires Node 18 or above. It supports getIdentityFlags(identifier, traits) to evaluate flags for any identity from the server. Experimentation support is available from version 9.1.0 onwards, with getExperimentFlag and trackEvent. The package was called flagsmith-nodejs before version 9.0.0. When your process finishes, call await flagsmith.close() to flush any buffered events."
+ },
+ {
+  "id": "chunk_24",
+  "doc": "API Reference",
+  "section": "The identities endpoints",
+  "text": "GET /api/v1/identities/?identifier=your-id retrieves the flags and traits for an identity. POST /api/v1/identities/ takes a JSON body with an identifier and a list of traits such as {\"identifier\":\"user_12345\",\"traits\":[{\"trait_key\":\"subscription_plan\",\"trait_value\":\"premium\"}]}, and it lazily creates the identity if it does not already exist. Both endpoints are billable and count against your monthly API request limit."
+ },
+ {
+  "id": "chunk_25",
+  "doc": "API Reference",
+  "section": "The flags endpoint",
+  "text": "GET /api/v1/flags/ returns the environment-level flags for the environment key supplied in the header. Using this endpoint with an identifier is deprecated; to get identity-specific flags use the identities endpoints instead. The flags endpoint is one of the billable endpoints, so frequent polling of environment flags counts against your monthly request allowance."
+ },
+ {
+  "id": "chunk_26",
+  "doc": "API Reference",
+  "section": "The Edge API",
+  "text": "SDK traffic is served by the Edge API at edge.api.flagsmith.com. Requests authenticate with the X-Environment-Key header holding the environment key. Requests made by the SDKs are not rate limited by design, so client polling and identity evaluation do not hit a request-per-minute ceiling. The Edge API is separate from the management API, which is used for configuration and administration."
+ },
+ {
+  "id": "chunk_27",
+  "doc": "System Limits",
+  "section": "Rate limits",
+  "text": "Requests made by the SDKs are not rate limited, by design. Requests made to management API endpoints, that is non-SDK endpoints used for administration, are subject to a default rate limit of 500 requests per minute. If you exceed the management rate limit you receive a 429 response and should back off. There is no per-environment limit on SDK traffic beyond your plan's monthly request allowance."
+ },
+ {
+  "id": "chunk_28",
+  "doc": "Pricing",
+  "section": "Billable endpoints and plan limits",
+  "text": "The endpoints that count against your monthly limit are /flags, /identities, /traits and /environment-document for server-side flags. The free plan allows up to 50,000 requests per month and up to 100,000 users in experiments per month, with overage charges applying if you exceed the limit. The Start-Up plan allows up to 1,000,000 requests per month and up to 500,000 users in experiments. If you go over the free plan limit, requests are blocked after a warning email."
+ },
+ {
+  "id": "chunk_29",
+  "doc": "System Limits",
+  "section": "Project limits",
+  "text": "A Flagsmith project can contain up to 1000 features, and up to 500 segments. There are no documented limits on the number of experiments, metrics or multivariate variations beyond the weight constraint that variation percentages must sum to 100 percent. Team member counts depend on the plan: the free plan allows a single team member per organisation."
+ },
+ {
+  "id": "chunk_30",
+  "doc": "Deployment",
+  "section": "Self-hosting with Docker",
+  "text": "Flagsmith is open source and can be self-hosted with Docker Compose. Experimentation is included by default in self-hosted installations, and works in both the Open Source version and the Enterprise Edition with no edition restriction. Self-hosted installations do not have API request limits, so request volume is bounded only by your infrastructure. A Kubernetes deployment via Helm charts is also supported."
+ },
+ {
+  "id": "chunk_31",
+  "doc": "Projects",
+  "section": "Environments",
+  "text": "Every project has at least two environments, development and production, and you can create more such as staging or QA. Each environment has its own environment key, its own flag values and its own identities. Identity bucketing is per environment, so the same identity can receive a different variation in development than in production. Experiments are created and run per environment."
+ },
+ {
+  "id": "chunk_32",
+  "doc": "Projects",
+  "section": "Organisations and projects",
+  "text": "A Flagsmith organisation contains one or more projects. Each project contains environments, features and segments. Team members are invited at the organisation level, and their role determines what they can change: administrators can manage billing and members, while regular users manage flags and experiments. Switching projects in the dashboard switches the set of features, environments and keys you are working with."
+ },
+ {
+  "id": "chunk_33",
+  "doc": "API Reference",
+  "section": "Environment keys",
+  "text": "There are two kinds of environment key. The client-side environment key is safe to embed in web and mobile applications and is used by the browser SDKs. The server-side key is used by server SDKs and must be kept secret; it can evaluate identity flags for any identity. Flags that are marked server-side only are never sent to clients holding the client-side key, and their values are only available through the server-side key or the environment document."
+ },
+ {
+  "id": "chunk_34",
+  "doc": "Experimentation",
+  "section": "Managing experiments through the API",
+  "text": "Experiments can be created and controlled through the management API. POST api/v1/environments/key/experiment-metrics/ creates a metric with a name, an aggregation such as occurrence, a direction, and a definition naming the event. POST api/v1/environments/key/experiments/ creates an experiment with a feature, a name, a hypothesis, its metrics, and a rollout configuration. There are also endpoints to start an experiment and to refresh its results, the latter allowed once every 5 minutes."
+ },
+ {
+  "id": "chunk_35",
+  "doc": "Experimentation",
+  "section": "Where results are stored",
+  "text": "Experiment results are computed from exposures and events stored in a warehouse. Processing the first event can take up to a few hours, after which subsequent data flows through with lower latency. Events older than 10 days, or more than 24 hours in the future, are rejected. A batch of events larger than 2 MiB is rejected whole, so split large batches into smaller ones before sending."
+ },
+ {
+  "id": "chunk_36",
+  "doc": "Server Side SDKs",
+  "section": "Local evaluation",
+  "text": "Server-side SDKs can operate in local evaluation mode, where the full environment document is downloaded and flags are evaluated in memory. In this mode the SDK makes roughly 1 API request per minute per instance to refresh the environment document, and no request per user evaluation. This is useful for high-traffic services because evaluating identity flags locally removes the per-identity network hop to the Edge API."
+ },
+ {
+  "id": "chunk_37",
+  "doc": "Experimentation",
+  "section": "Event batching and delivery",
+  "text": "The SDKs buffer events locally and append them to v1/events in batches, by default every 10 seconds. The events endpoint accepts the X-Environment-Key header. Delivery is at least once: if a delivery fails the SDK retries, which means a retried delivery can occasionally store an event twice. Calling flushEvents forces any buffered events to be sent immediately, which you should do before your process exits."
+ },
+ {
+  "id": "chunk_38",
+  "doc": "Experimentation",
+  "section": "Event values on the wire",
+  "text": "The value attached to an event is serialised as a string on the wire and parsed back to a number when metrics are computed. If the value is missing or not numeric it is treated as zero, so Sum and Mean metrics will silently ignore non-numeric values rather than erroring. Event names starting with a dollar sign are reserved for system events such as flag exposures and throw an error if you try to send one yourself."
+ },
+ {
+  "id": "chunk_39",
+  "doc": "Experimentation",
+  "section": "Variation labels",
+  "text": "Every variation of a multivariate flag has a label. Exposures are attributed by label, so a variation without a label, for example one created through the API without a key, is not counted in results. The label is what appears in the results table next to each variant's users, conversions, lift and chance to beat control. Give variants meaningful labels before starting an experiment, because renaming does not re-attribute past exposures."
+ },
+ {
+  "id": "chunk_40",
+  "doc": "Experimentation",
+  "section": "Reading the results table",
+  "text": "The analysis table breaks each variation down against control. For each variant it shows the number of enrolled users, the metric value, the lift versus control, the 95 percent credible interval for that lift, and the win probability, which is the chance the variation beats control. The recommended rollout banner appears when a variation crosses the 95 percent chance to win threshold. Excluded identities, such as those quarantined for seeing multiple variations, are shown separately."
+ }
+]
