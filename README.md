@@ -7,6 +7,11 @@ one ranks the correct documentation chunk first most often.
 
 Built for **Track 01 — "Test Something Real"** of Toggle Wars (WeMakeDevs × Flagsmith).
 
+**Live demo:** <https://flagrag.onrender.com> — hosted on Render's free tier (a GitHub Actions
+pinger keeps it awake). The very first request after a long idle can take ~50s to spin up;
+every search after that is served in under a second, each one routed by the Flagsmith flag to
+the winning `contextual` pipeline.
+
 ## The experiment
 
 | | |
