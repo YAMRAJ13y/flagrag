@@ -94,8 +94,25 @@ run: exposure recorded via `getExperimentFlag`, success reported via the `gold_r
 Both treatments beat plain BM25 keyword search by ~10–11 percentage points, with contextual
 hybrid the strongest — consistent with the offline calibration (78.3% / 85.8% / 87.5%) and with
 per-run client-side measurements across two independent full runs (all within ±1.2pp).
-Flagsmith's Bayesian engine computed lift, 95% credible intervals and chance-to-beat-control per
-variant from these same events — see the demo video for the dashboard.
+
+**Flagsmith's Bayesian verdict on those events:**
+
+| Variant | Exposures | Occ. rate | Lift vs control | 95% credible interval | Win probability |
+|---|---|---|---|---|---|
+| keyword (control) | 146 | 77.4% | Baseline | Baseline | <1% |
+| hybrid | 151 | 87.4% | **+12.9%** | [0.9%, 25.0%] | **98%** |
+| contextual | 153 | 88.2% | **+14.0%** | [2.0%, 26.0%] | **99%** |
+
+> **99% Winner Probability Confirmed — contextual is outperforming Control by +14.0% with 99%
+> probability of being the best variant. Consider rolling out contextual to all users.**
+> — Flagsmith's recommendation banner at 450 enrolled users
+
+**Winner shipped:** the flag's default value was flipped from `keyword` to `contextual` — every
+user now gets the winning retrieval architecture, with no redeploy.
+
+![Flagsmith experiment results — winner banner](docs/experiment-winner.png)
+
+![Flagsmith analysis — win probabilities](docs/experiment-analysis.png)
 
 **Methodology note — Occurrence-semantics correction.** The first full run sent a `gold_rank1`
 event on every query (value 1 on hits, 0 on misses). That is incorrect for an Occurrence metric:
